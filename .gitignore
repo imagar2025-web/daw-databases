@@ -1,0 +1,16 @@
+# IDE
+.idea/
+.vscode/
+nbproject/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Backups
+*.bak
+*.tmp
+
+# PDFs (theory, not code)
+*.pdf
+*.ppt
